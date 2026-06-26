@@ -26,6 +26,7 @@ const TEMPLATING: DefaultTheme.SidebarItem = {
         { text: 'Jinja', link: '/configuration/templating/jinja' },
         { text: 'Placeholder', link: '/configuration/templating/placeholder' },
         { text: 'Python', link: '/configuration/templating/python' },
+        { text: 'Dataform', link: '/configuration/templating/dataform' },
         { text: 'dbt', link: '/configuration/templating/dbt' },
         { text: 'Generic Templater', link: '/configuration/templating/generic' },
     ]

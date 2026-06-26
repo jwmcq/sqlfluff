@@ -25,6 +25,7 @@ SQLFluff natively supports the following templating engines
 - [Jinja templater](jinja)
 - [Placeholder templater](placeholder)
 - [Python templater](python)
+- [Dataform templater](dataform)
 
 Also, SQLFluff has an integration to use `dbt` as a templater.
 
@@ -53,4 +54,5 @@ configuration.
 - [Jinja templater](jinja)
 - [Placeholder templater](placeholder)
 - [Python templater](python)
+- [Dataform templater](dataform)
 - [dbt templater](dbt)
